@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarbesh Kumar – CAE Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f2f5f8;--tint:#e3ebf3;--surface:#fff;--ink:#13202c;--muted:#506172;--line:#d2dbe5;--accent:#1c5fa8;--hot:#d9482b;--chip:#e4ecf4;
+--navy:#0b1626;--navy2:#13253c;--onnavy:#eaf1f8;--mutenavy:#9db0c4;--sky:#6fb1f2;
+--head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1620;--tint:#121e2b;--surface:#15212d;--ink:#e8eef4;--muted:#9aaabb;--line:#26364a;--accent:#6fb1f2;--hot:#ff7a59;--chip:#1d2d3e}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1620;--tint:#121e2b;--surface:#15212d;--ink:#e8eef4;--muted:#9aaabb;--line:#26364a;--accent:#6fb1f2;--hot:#ff7a59;--chip:#1d2d3e}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:30}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+h2{font:700 clamp(1.9rem,4vw,2.6rem)/1.1 var(--head);margin:0 0 1.8rem}
+section{padding:4.5rem 0}
+.dk{background:var(--navy);color:var(--onnavy)}
+.dk p,.dk .sub{color:var(--mutenavy)}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navy);border-bottom:1px solid #20344d}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:56px}
+.logo{font:700 1.15rem var(--head);color:#fff;text-decoration:none;letter-spacing:.02em}
+.nav nav{display:flex;gap:1.2rem;overflow-x:auto;scrollbar-width:none}
+.nav nav a{color:var(--mutenavy);text-decoration:none;font-size:.92rem;white-space:nowrap}
+.nav nav a:hover{color:#fff}
+.theme{border:1px solid #2d4666;background:transparent;color:#fff;border-radius:999px;padding:.3rem .85rem;font:inherit;font-size:.85rem;cursor:pointer}
+
+/* hero */
+.hero{padding:4rem 0 4.5rem;background:radial-gradient(ellipse at 80% 20%,#16365c 0,var(--navy) 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+h1{font:700 clamp(3rem,8vw,5.6rem)/.95 var(--head);margin:0 0 1rem;color:#fff}
+.role{font:500 1.4rem/1.35 var(--head);color:var(--sky);margin:0 0 1rem}
+.lead{max-width:33rem;margin:0 0 1.6rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid #fff;color:#fff}
+.btn.main{background:#fff;color:var(--navy)}
+.fea{margin:0;border:1px solid #27405e;border-radius:12px;padding:.9rem}
+.fea{background:#0d1c30}
+.fea svg{display:block;width:100%;height:auto}
+.fea figcaption{display:flex;align-items:center;gap:.8rem;font-size:.8rem;color:var(--mutenavy);margin-top:.6rem}
+.legend{flex:1;height:10px;border-radius:5px;background:linear-gradient(90deg,#2b4fd8,#1fb5e6,#2fc47a,#f2d03b,#f08a2b,#d6282a)}
+.contour{animation:glow 5s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.85}to{opacity:1}}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.about .big{font:500 clamp(1.5rem,3vw,2.1rem)/1.3 var(--head);margin:0 0 1.2rem}
+.about p{color:var(--muted);max-width:36rem;margin:0}
+.tiles{display:grid;gap:.9rem}
+.tile{border-left:5px solid var(--hot);background:var(--surface);padding:.9rem 1.1rem;border-radius:0 8px 8px 0}
+.tile:nth-child(2){border-color:var(--accent)}.tile:nth-child(3){border-color:#2fa56f}
+.tile b{display:block;font:700 1.7rem/1.1 var(--head)}.tile span{color:var(--muted);font-size:.9rem}
+
+/* workflow */
+.flow{background:var(--tint)}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:0 0 2rem;padding:0;list-style:none;filter:drop-shadow(0 2px 0 var(--line))}
+.steps li{background:var(--accent);color:#fff;padding:1rem 1.6rem 1rem 1.9rem;font:700 .98rem/1.25 var(--head);clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%);margin-left:-8px;display:flex;align-items:center;min-height:68px}
+.steps li:first-child{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%);margin-left:0}
+.steps li:nth-child(2){background:#2a70bd}.steps li:nth-child(3){background:#2f8aa8}.steps li:nth-child(4){background:#2d9a7c}.steps li:nth-child(5){background:#c98a1c}.steps li:nth-child(6){background:var(--hot)}
+.toolgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+.toolgrid div{background:var(--surface);border-radius:10px;padding:1rem 1.1rem}
+.toolgrid h3{margin:0 0 .5rem;font:700 1.05rem var(--head)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.chips li{background:var(--chip);border-radius:5px;padding:.1rem .6rem;font-size:.87rem}
+
+/* experience */
+.xp{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.job{background:var(--navy2);border:1px solid #27405e;border-radius:14px;padding:1.8rem}
+.job .yr{font:700 2.6rem/1 var(--head);color:var(--sky);margin:0}
+.job .mo{color:var(--mutenavy);font-size:.88rem;margin:.2rem 0 1.2rem}
+.job h3{font:700 1.4rem/1.2 var(--head);margin:0}
+.job .at{color:var(--mutenavy);margin:.2rem 0 1rem}
+.job ul{margin:0;padding-left:1.1rem;color:#c5d3e2}.job li{margin-bottom:.5rem}
+.job.now{border-top:4px solid var(--hot)}.job:not(.now){border-top:4px solid var(--sky)}
+
+/* projects bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.card{border-radius:16px;padding:1.5rem;position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.card h3{font:700 1.4rem/1.15 var(--head);margin:0 0 .2rem}
+.card .k{font-size:.85rem;color:var(--muted);margin:0 0 .8rem}
+.card p{margin:0 0 .6rem}
+.card .tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.8rem}
+.card .tags span{font-size:.78rem;padding:.05rem .55rem;border-radius:999px;border:1px solid currentColor}
+.c1{grid-column:span 4;background:linear-gradient(135deg,#123a66,#1c5fa8);color:#fff;border:0;min-height:300px}
+.c1 .k,.c1 p{color:#d6e5f6}
+.c1 .vessel{position:absolute;right:-30px;bottom:-30px;width:210px;height:130px;border-radius:65px;border:3px solid rgba(255,255,255,.35);background:linear-gradient(90deg,rgba(255,255,255,.05),rgba(255,255,255,.22),rgba(255,255,255,.05))}
+.c1 .vessel::after{content:"";position:absolute;left:46%;top:-16px;width:30px;height:18px;border:3px solid rgba(255,255,255,.35);border-bottom:0}
+.c1 .in{max-width:30rem;position:relative}
+.c2{grid-column:span 2;background:linear-gradient(180deg,#d6282a,#f08a2b 45%,#f2d03b 65%,#1fb5e6);color:#1b0d05;border:0}
+.c2 .k,.c2 p{color:#2a1608}
+.c3{grid-column:span 3;border-left:8px solid #2f8aa8}
+.c4{grid-column:span 3;border-left:8px solid #2fa56f;background:var(--tint)}
+.cn{display:flex;gap:6px;margin-bottom:1rem}.cn i{height:8px;border-radius:4px;background:#2fa56f;width:34px}.cn i:nth-child(2){width:18px;background:var(--accent)}.cn i:nth-child(3){width:50px;background:#c98a1c}
+
+/* education path */
+.edu{background:var(--tint)}
+.path{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0;padding:2.2rem 0 0;list-style:none;position:relative}
+.path::before{content:"";position:absolute;left:0;right:0;top:12px;height:3px;background:var(--line)}
+.path li{position:relative;padding:1.2rem 1rem 0 0}
+.path li::before{content:"";position:absolute;top:-9px;left:0;width:18px;height:18px;border-radius:50%;background:var(--accent);border:3px solid var(--tint)}
+.path li:last-child::before{background:var(--hot)}
+.path .y{font:700 2rem/1 var(--head);display:block;margin-bottom:.4rem}
+.path h3{font:700 1.02rem/1.3 var(--head);margin:0 0 .3rem}
+.path p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* achievements */
+.ach{background:var(--hot);color:#1d0a04;padding:3.5rem 0}
+:root[data-theme="dark"] .ach{color:#1d0a04}
+.ach .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:2.5rem;align-items:center}
+.ach .num{font:700 clamp(5rem,14vw,9rem)/.85 var(--head);color:#fff}
+.ach h2{margin:0 0 .4rem;font-size:1.9rem}.ach p{margin:0;max-width:30rem}
+.hoop{border:2px solid #1d0a04;border-radius:12px;padding:.9rem 1.2rem;font-weight:600;max-width:15rem}
+
+/* contact */
+.contact{text-align:center;padding:5rem 0 4.5rem}
+.contact h2{font-size:clamp(2.4rem,7vw,4.5rem);color:#fff}
+.contact p{max-width:32rem;margin:0 auto 1.8rem}
+.mail{display:inline-block;font:700 clamp(1.1rem,3.4vw,1.8rem) var(--head);color:var(--navy);background:var(--sky);padding:.9rem 1.8rem;border-radius:999px;text-decoration:none;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
+.mail.li{background:transparent;color:#fff;border:2px solid var(--sky)}
+.mail:hover{filter:brightness(1.1)}
+footer{background:var(--navy);color:var(--mutenavy);text-align:center;font-size:.85rem;padding:1.2rem 1rem 2rem;border-top:1px solid #20344d}
+
+@media (max-width:860px){
+ .hero .wrap,.about,.xp{grid-template-columns:1fr}
+ .nav nav{display:none}
+ .steps{grid-template-columns:1fr 1fr;gap:.5rem;filter:none}.steps li,.steps li:first-child{clip-path:none;margin:0;border-radius:8px}
+ .bento{grid-template-columns:1fr}.bento .card{grid-column:auto!important}
+ .path{grid-template-columns:1fr;padding:0 0 0 1.8rem}.path::before{left:8px;right:auto;top:0;bottom:0;width:3px;height:auto}
+ .path li{padding:0 0 1.8rem}.path li::before{left:-30px;top:6px}
+ .ach .wrap{grid-template-columns:1fr;gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){.contour{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#top">Sarbesh Kumar</a>
+ <nav aria-label="Sections"><a href="#about">About</a><a href="#workflow">Workflow</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+ <button class="theme" id="theme" type="button">Dark mode</button>
+</div></header>
+
+<main id="top">
+<div class="hero dk"><div class="wrap">
+ <div>
+  <h1>Sarbesh Kumar</h1>
+  <p class="role">CAE engineer in structural and thermal simulation</p>
+  <p class="lead">I build finite element models of car bodies, chassis, pressure vessels and turbocharger parts, then read the stress to show designers where a part is safe and where it is not.</p>
+  <div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+ </div>
+ <figure class="fea">
+  <svg viewBox="0 0 400 300" role="img" aria-label="Stress contour around a hole in a plate, like an FEA result">
+   <defs>
+    <pattern id="m" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20M0 0L20 20" fill="none" stroke="#0b1a33" stroke-width=".6"/></pattern>
+    <radialGradient id="s"><stop offset="22%" stop-color="#d6282a"/><stop offset="30%" stop-color="#f08a2b"/><stop offset="40%" stop-color="#f2d03b"/><stop offset="52%" stop-color="#2fc47a"/><stop offset="68%" stop-color="#1fb5e6"/><stop offset="100%" stop-color="#2b4fd8"/></radialGradient>
+    <clipPath id="p"><rect x="20" y="20" width="360" height="260" rx="6"/></clipPath>
+   </defs>
+   <g clip-path="url(#p)"><rect x="20" y="20" width="360" height="260" fill="#2b4fd8"/><ellipse class="contour" cx="200" cy="150" rx="230" ry="150" fill="url(#s)"/><rect x="20" y="20" width="360" height="260" fill="url(#m)" opacity=".4"/></g>
+   <circle cx="200" cy="150" r="34" fill="#0d1c30" stroke="#0b1a33" stroke-width="1.5"/>
+   <g fill="#eaf1f8" stroke="#eaf1f8" stroke-width="2"><path d="M20 150H2M380 150H398" fill="none"/><path d="M10 143l-8 7 8 7zM390 143l8 7-8 7z"/></g>
+   <text x="238" y="108" font-size="11" fill="#fff" font-family="IBM Plex Sans,Arial,sans-serif">peak stress at hole edge</text>
+  </svg>
+  <figcaption><span>Low</span><div class="legend"></div><span>High</span></figcaption>
+ </figure>
+</div></div>
+
+<section id="about"><div class="wrap about">
+ <div>
+  <p class="big">I check whether a design will hold, using simulation that behaves like the physical test.</p>
+  <p>My daily work covers geometry cleanup, meshing, contacts and boundary conditions, solving, and the report that explains the result. A good mesh with the wrong boundary conditions still gives the wrong answer, so I spend the most care on the setup. I am now studying Machine Design at IIT (ISM) Dhanbad.</p>
+ </div>
+ <div class="tiles">
+  <div class="tile"><b>2+ years</b><span>industry CAE experience</span></div>
+  <div class="tile"><b>BIW, chassis, vessels</b><span>models built and validated</span></div>
+  <div class="tile"><b>ASME VIII-2</b><span>code-based stress checks</span></div>
+ </div>
+</div></section>
+
+<section id="workflow" class="flow"><div class="wrap">
+ <h2>How I work, and the tools I use</h2>
+ <ol class="steps"><li>Geometry cleanup</li><li>Meshing</li><li>Model setup</li><li>Solve</li><li>Post-process</li><li>Report</li></ol>
+ <div class="toolgrid">
+  <div><h3>Pre-processing</h3><ul class="chips"><li>SpaceClaim</li><li>HyperMesh</li><li>ANSYS Workbench</li></ul></div>
+  <div><h3>Solving</h3><ul class="chips"><li>ANSYS Workbench</li><li>Linear static</li><li>Modal</li><li>Thermal</li></ul></div>
+  <div><h3>Post-processing</h3><ul class="chips"><li>Workbench</li><li>ANSYS APDL</li><li>Stress linearization</li></ul></div>
+  <div><h3>Design and math</h3><ul class="chips"><li>SolidWorks</li><li>MATLAB</li></ul></div>
+ </div>
+</div></section>
+
+<section id="experience" class="dk"><div class="wrap">
+ <h2 style="color:#fff">Experience</h2>
+ <div class="xp">
+  <article class="job now">
+   <p class="yr">2025–26</p><p class="mo">August 2025 to June 2026</p>
+   <h3>CAE Engineer</h3><p class="at">P2P Analysis and Solution, Chandigarh</p>
+   <ul><li>Ran linear static, modal and structural simulations in ANSYS to find high-stress zones and deformation under critical load cases.</li><li>Wrote reports with all results and contour plots from the solver output.</li></ul>
+  </article>
+  <article class="job">
+   <p class="yr">2024–25</p><p class="mo">February 2024 to July 2025</p>
+   <h3>CAE Engineer</h3><p class="at">Fesolve Engineering Services Pvt. Ltd., Pune</p>
+   <ul><li>Built and validated FE models of BIW, chassis and other assemblies in HyperMesh and ANSYS Workbench, meeting mesh quality targets for warpage, aspect ratio and Jacobian.</li><li>Defined boundary conditions, contacts and connections that reproduce physical bench tests.</li></ul>
+  </article>
+ </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+ <h2>Projects</h2>
+ <div class="bento">
+  <article class="card c1"><div class="vessel" aria-hidden="true"></div><div class="in">
+   <h3>Condensate pressure vessel</h3><p class="k">Static linear analysis to ASME</p>
+   <p>Checked the strength of the vessel under design and test pressures. Stress Classification Lines were placed at key locations and the stresses linearized, then compared with ASME Section VIII Division 2 limits using Section II Part D material data.</p>
+   <p>Stresses stayed within permissible limits.</p>
+   <div class="tags"><span>ANSYS</span><span>ASME VIII-2</span><span>SCL</span></div></div>
+  </article>
+  <article class="card c2">
+   <h3>Turbocharger housing</h3><p class="k">Thermal stress analysis</p>
+   <p>Steady-state thermal results were linked to a structural model to see the stresses from the temperature gradient. The design was found safe.</p>
+   <div class="tags"><span>Thermal</span><span>Coupled</span></div>
+  </article>
+  <article class="card c3">
+   <h3>Car window regulator</h3><p class="k">Glass blocking and push analysis</p>
+   <p>Assessed glass blocking at the upper and lower stall positions, glass push, and the rail.</p>
+   <div class="tags" style="color:#2f8aa8"><span>Contact</span><span>Automotive</span></div>
+  </article>
+  <article class="card c4">
+   <div class="cn" aria-hidden="true"><i></i><i></i><i></i></div>
+   <h3>Solar-powered belt conveyor</h3><p class="k">Academic project, B.Tech</p>
+   <p>Buckets on a belt lift material to a higher point. A DC motor on solar power drives the pulley, cutting factory power use.</p>
+   <div class="tags" style="color:#2fa56f"><span>Mechanical design</span><span>Solar</span></div>
+  </article>
+ </div>
+</div></section>
+
+<section id="education" class="edu"><div class="wrap">
+ <h2>Education</h2>
+ <ol class="path">
+  <li><span class="y">2013</span><h3>Class X, CBSE</h3><p>Kendriya Vidyalaya, RRL, Jorhat<br>8.4 CGPA</p></li>
+  <li><span class="y">2015</span><h3>Class XII, Bihar State Board</h3><p>Maharaja College, Ara<br>64%</p></li>
+  <li><span class="y">2020</span><h3>B.Tech, Mechanical Engineering</h3><p>Swami Vivekananda Institute of Engineering and Technology, Rajpura<br>CGPA 8.53 / 10</p></li>
+  <li><span class="y">2028</span><h3>M.Tech, Machine Design</h3><p>IIT (ISM) Dhanbad<br>Expected May 2028</p></li>
+ </ol>
+</div></section>
+
+<div class="ach"><div class="wrap">
+ <div class="num">494</div>
+ <div><h2>GATE 2025, Mechanical Engineering</h2><p>All India Rank 4104, which led to my place at IIT (ISM) Dhanbad.</p></div>
+ <div class="hoop">Also play basketball at regional level.</div>
+</div></div>
+
+<section id="contact" class="contact dk"><div class="wrap">
+ <h2>Let’s talk</h2>
+ <p>Open to CAE, structural analysis and machine design roles, and to projects where simulation informs a real design decision.</p>
+ <div class="links">
+  <a class="mail li" href="https://www.linkedin.com/in/sarbesh-kumar-a2642a177/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+  <a class="mail" href="mailto:26mt0484@iitism.ac.in">26mt0484@iitism.ac.in</a>
+ </div>
+</div></section>
+</main>
+<footer>© 2026 Sarbesh Kumar · Dhanbad, Jharkhand, India · English, Hindi</footer>
+
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('theme');
+function d(){var t=r.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function l(){b.textContent=d()?'Light mode':'Dark mode'}
+try{var s=localStorage.getItem('theme');if(s)r.setAttribute('data-theme',s)}catch(e){}
+l();b.addEventListener('click',function(){var n=d()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}l()})})();
+</script>
+</body>
+</html>
